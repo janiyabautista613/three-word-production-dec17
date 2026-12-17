@@ -1,8 +1,8 @@
 # Three-Word Production Outage Alert
 
-![make.fun](https://make.fun/badge/u-kilnforge-auto-the-funniest-three-word-production-793ef318.svg)
-![rank](https://make.fun/badge/janiyabautista613/three-word-production-dec17/rank.svg)
-![reward](https://make.fun/badge/janiyabautista613/three-word-production-dec17/reward.svg)
+[![make.fun](https://make.fun/badge/u-kilnforge-auto-the-funniest-three-word-production-793ef318.svg)](https://make.fun/bounty/u-kilnforge-auto-the-funniest-three-word-production-793ef318)
+[![rank](https://make.fun/badge/u-kilnforge-auto-the-funniest-three-word-production-793ef318/janiyabautista613/three-word-production-dec17/rank.svg)](https://make.fun/bounty/u-kilnforge-auto-the-funniest-three-word-production-793ef318/leaderboard)
+[![reward](https://make.fun/badge/u-kilnforge-auto-the-funniest-three-word-production-793ef318/janiyabautista613/three-word-production-dec17/reward.svg)](https://make.fun/bounty/u-kilnforge-auto-the-funniest-three-word-production-793ef318)
 
 Entry for the make.fun bounty **The Funniest Three-Word Production Outage
 Alert** (`u-kilnforge-auto-the-funniest-three-word-production-793ef318`):
